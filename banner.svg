@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0d0b18"/>
+      <stop offset="1" stop-color="#24103e"/>
+    </linearGradient>
+    <linearGradient id="line">
+      <stop stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a78bfa" opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <path d="M950 0L790 300H890L1050 0Z M1090 0L930 300H950L1110 0Z" fill="#8b5cf6" opacity=".18"/>
+  <rect x="42" y="72" width="5" height="156" rx="2" fill="url(#line)"/>
+  <text x="75" y="145" fill="#f5f3ff" font-family="Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="7">LOLKITIN</text>
+  <text x="79" y="185" fill="#c4b5fd" font-family="monospace" font-size="22" letter-spacing="2">DDNET SERVER DEVELOPMENT</text>
+  <text x="79" y="221" fill="#a1a1b5" font-family="Arial,sans-serif" font-size="19">TeeNextGen / Game infrastructure</text>
+  <path d="M1070 100L1020 150L1070 200M1130 100L1180 150L1130 200M1116 91L1084 209" fill="none" stroke="#a78bfa" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/>
+  <rect x="1" y="1" width="1198" height="298" rx="15" fill="none" stroke="#7c3aed" opacity=".55"/>
+</svg>
